@@ -7,12 +7,13 @@
 
 .grid-container {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
     grid-template-areas: 
-    "header header"
-    "sidebar main"
-    ;
+        "header"
+        "sidebar"
+        "main";
+    gap: 24px;
 
 }
 
@@ -91,6 +92,18 @@ main > h3 {
 
 
 @media (min-width: 1024px) {
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: 
+    "header header"
+    "sidebar main"
+    ;
+}
+
+
     header, .sidebar, main {
     min-height: 40dvh;
     padding-left: 20px;
