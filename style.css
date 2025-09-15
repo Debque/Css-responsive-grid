@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: 
+    "header header"
+    "sidebar main"
+    ;
+
+}
+
+header, .sidebar, main {
+    min-height: 40dvh;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+header {
+    grid-area: header;
+    background-color: lightgray;
+    min-height: 200px;
+   padding: 40px 20px; 
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    height: auto;
+}
+
+
+
+.circle {
+    margin-right: 0;
+    margin-bottom: 20px;
+}
+
+
+.circle img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: lightblue;
+    padding: 30px 20px;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar > h3 {
+    text-align: center;
+    margin-bottom: 16px;
+    font-size: 1.3rem;
+}
+
+main {
+    grid-area: main;
+    background-color: lightcyan;
+   padding: 30px 20px;
+    border-radius: 16px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main > h3 {
+    text-align: center;
+    margin-bottom: 16px;
+    font-size: 1.3rem;
+}
+
+
+
+
+@media (min-width: 1024px) {
+    header, .sidebar, main {
+    min-height: 40dvh;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+
+header {
+    grid-area: header;
+    background-color: lightgray;
+    height: 400px;
+    position: relative;
+    padding-left: 340px;
+    padding-top: 50px;
+}
+
+.circle {
+    width: 300px;
+    height:300px;
+    border-radius: 50%;
+    margin: 0;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    
+    
+}
+
+.circle img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: lightblue;
+    
+}
+
+.sidebar > h3 {
+    text-align: center;
+}
+
+main {
+    grid-area: main;
+    background-color: lightcyan;
+   
+}
+
+main > h3 {
+    text-align: center;
+}
+}
